@@ -1,0 +1,27 @@
+{
+  "name": "winterchristmas-extreme",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.0.7",
+    "@react-three/fiber": "^9.1.2",
+    "@react-three/postprocessing": "^3.0.4",
+    "gsap": "^3.13.0",
+    "leva": "^0.10.0",
+    "postprocessing": "^6.37.8",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  },
+  "description": "Experiencia navideña cinematográfica dedicada a Valentina con React, Three.js, GLSL, GSAP y audio interactivo."
+}
